@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.DS_Store
+checkpoints/
+*.pth
+*.pt
+*.pkl
+*.joblib
+*.ubj
+*.xgb
+data/
+.pytest_cache/
